@@ -1,6 +1,6 @@
 # Privacy Policy: ContextOS plugin
 
-Last updated: 26 October 2026
+Last updated: 17 December 2026
 
 ContextOS runs entirely on your computer. The author does not run any
 server and does not receive, collect or store any of your data.
@@ -9,7 +9,8 @@ server and does not receive, collect or store any of your data.
 - Memories that you or Claude save (decisions, notes, todos, skills),
   in a local SQLite database under ~/.contextos/ on your machine.
 - Log files under ~/.contextos/logs/. Memory content is not written to
-  logs, except that saving a skill logs the skill's short name and tags.
+  logs. Where a log entry refers to a memory, it records the memory's id,
+  length or a short hash instead.
 
 ## What ContextOS reads
 - Git information for the current repository: branch, recent commit
